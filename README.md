@@ -1,6 +1,6 @@
 <!-- Banner de digitação animada -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F59E0B&center=true&vCenter=true&width=650&lines=Oi%2C+eu+sou+o+Braian+Le%C3%A3o!+%F0%9F%91%8B;Data+Analyst+%26+BI+%E2%86%92+Data+Engineering;SecOps+%7C+Python+%7C+SQL+%7C+Power+BI+%7C+Databricks;Transformando+dados+em+decis%C3%B5es+reais" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F59E0B&center=true&vCenter=true&width=650&lines=Oi%2C+eu+sou+o+Braian+Le%C3%A3o!+%F0%9F%91%8B;Data+Analyst+%26+BI+%E2%86%92+Data+Engineering;Python+%7C+SQL+%7C+Power+BI+%7C+Databricks+%7C+Airflow;Transformando+dados+em+decis%C3%B5es+reais" alt="Typing SVG" />
 </p>
 
 <!-- Seletor visual / Badges de acesso rápido -->
@@ -14,35 +14,33 @@
 
 <!-- Bloco em Português (aberto por padrão) -->
 <details open>
-  <summary>🇧🇷 <strong>Leia em Português</strong> (clique para recolher)</summary>
+  <summary>🌐 <strong>Leia em Português</strong> (clique para recolher)</summary>
   <br>
 
-  Sou **Analista de Dados & BI** em transição para **Engenharia de Dados**, atualmente também estagiando em **IT & Security Operations**.  
+  Sou **Analista de Dados & BI** em transição para **Engenharia de Dados**.  
   De Gravataí / Porto Alegre (RS), finalizando a graduação em **Análise e Desenvolvimento de Sistemas** na **CESUCA**.
 
   Gosto de transformar dados brutos e processos manuais em pipelines confiáveis, dashboards que as pessoas realmente usam e soluções práticas que economizam tempo de operação.
 
-  * 🔭 **Atualmente:** Analisando ofensas no **IBM QRadar SIEM**, gerenciando fluxos no **Jira** e documentando regras no **Confluence**.
-  * 📊 **Experiência anterior:** 4+ anos com **Data Analytics / BI** no varejo multinacional (**Lojas Renner S.A.**), reduzindo a latência de dados de **3–4 semanas para D-1**.
-  * 🌱 **Estudando:** Engenharia de Dados (pipelines end-to-end, orquestração e cloud).
-  * 💡 **Interesses:** Dados, automação, segurança da informação, dev web/mobile e cultura geek/TCG.
+  * 📊 **Experiência:** 4+ anos com **Data Analytics / BI** no varejo multinacional (**Lojas Renner S.A.**), construindo dashboards de KPIs e automações que reduziram a latência de dados de **3–4 semanas para D-1**.
+  * 🌱 **Foco atual:** Aprofundando em **Engenharia de Dados** (pipelines end-to-end, orquestração e cloud).
+  * 💡 **Interesses:** Dados, BI, automação, desenvolvimento web/mobile e cultura geek/TCG.
 
 </details>
 
 <!-- Bloco em Inglês (clicável para expandir) -->
 <details>
-  <summary>🇺🇸 <strong>Read in English</strong> (click to expand)</summary>
+  <summary>🌐 <strong>Read in English</strong> (click to expand)</summary>
   <br>
 
-  I'm a **Data Analyst & BI** transitioning into **Data Engineering**, currently also working as an **IT & Security Operations Intern**.  
+  I'm a **Data Analyst & BI** transitioning into **Data Engineering**.  
   Based in Southern Brazil, completing my degree in **Systems Analysis and Development** at **CESUCA**.
 
   I enjoy turning raw data and manual workflows into reliable pipelines, actionable dashboards, and practical solutions that save operational time.
 
-  * 🔭 **Currently:** Analyzing offenses in **IBM QRadar SIEM**, managing tickets in **Jira**, and documenting rules in **Confluence**.
-  * 📊 **Previous experience:** 4+ years in **Data Analytics / BI** in multinational retail (**Lojas Renner S.A.**), cutting data latency from **3–4 weeks down to D-1**.
-  * 🌱 **Learning:** Data Engineering (end-to-end pipelines, orchestration, and cloud).
-  * 💡 **Interests:** Data, automation, cybersecurity, web/mobile dev, and geek/TCG culture.
+  * 📊 **Experience:** 4+ years in **Data Analytics / BI** in multinational retail (**Lojas Renner S.A.**), building KPI dashboards and automations that cut data latency from **3–4 weeks down to D-1**.
+  * 🌱 **Current focus:** Diving deeper into **Data Engineering** (end-to-end pipelines, orchestration, and cloud).
+  * 💡 **Interests:** Data, BI, automation, web/mobile dev, and geek/TCG culture.
 
 </details>
 
@@ -67,14 +65,12 @@
   <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
   <br>
-  <!-- Dev & SecOps -->
+  <!-- Dev & Ambiente -->
   <img src="https://img.shields.io/badge/PHP_8.2-777BB4?style=flat-square&logo=php&logoColor=white" />
   <img src="https://img.shields.io/badge/Laravel_11-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
   <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux_Mint-87CF3E?style=flat-square&logo=linuxmint&logoColor=black" />
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" />
-  <img src="https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white" />
 </p>
 
 ---
@@ -92,6 +88,16 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=braianleao&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=f59e0b&icon_color=a855f7&text_color=e2e8f0" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=braianleao&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=f59e0b&text_color=e2e8f0" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=braianleao&theme=tokyonight&hide_border=true&background=0f172a&ring=f59e0b&fire=a855f7&currStreakLabel=f59e0b" alt="GitHub Streak" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=braianleao&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=f59e0b&text_color=e2e8f0" alt="Top Languages" />
+</p>
+
+---
+
+### 🎧 Spotify
+
+<p align="center">
+  <a href="https://open.spotify.com/">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=312v3czzw3e6zgqxvwndne56fcx4&cover_image=true&theme=novatorem&show_offline=true&background_color=0f172a&interchange=false&bar_color=f59e0b&bar_color_cover=false" alt="Spotify Now Playing" />
+  </a>
 </p>
